@@ -32,11 +32,10 @@
 ### // stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py&theme=dark" alt="tier 1" /><br/>
-  <img src="https://skillicons.dev/icons?i=ts,js&theme=dark" alt="tier 2" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,fastapi&theme=dark" alt="tier 3" /><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,postgres,redis&theme=dark" alt="tier 4" /><br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,sqlite,docker,linux,git&theme=dark" alt="tier 5" />
+  <img src="https://skillicons.dev/icons?i=rust&theme=dark" alt="tier 1" /><br/>
+  <img src="https://skillicons.dev/icons?i=py,dart,flutter&theme=dark" alt="tier 2" /><br/>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,fastapi&theme=dark" alt="tier 3" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,sqlite,docker,linux,git&theme=dark" alt="tier 4" />
 </p>
 
 <br/>
@@ -44,6 +43,11 @@
 ### // stats
 
 <div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=fx-rw&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fx-rw&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&layout=compact" alt="Top Languages" />
+
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com/?user=fx-rw&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
 
